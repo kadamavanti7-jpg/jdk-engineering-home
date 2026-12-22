@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JDK Engineering Solutions — Specialty Industrial Lubricants</title>
+  <meta name="description" content="JDK Engineering Solutions Pvt. Ltd. supplies industrial lubricants, coatings and consumables across India.">
+  <meta name="theme-color" content="#050506">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23050506'/%3E%3Crect x='7' y='21' width='18' height='4' fill='%23F59E0B'/%3E%3Ctext x='6' y='18' font-family='Arial,sans-serif' font-size='12' font-weight='800' fill='%23FFFFFF'%3EJDK%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="preload" as="image" href="assets/hero-oil-drop.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#hero" class="brand-mark" aria-label="JDK Engineering Solutions home">
+        <span class="brand-accent" aria-hidden="true"></span>
+        <span>JDK</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#extreme-temp">Products</a>
+        <a href="#industries">Industries</a>
+        <a href="#partners">Partners</a>
+        <button type="button" class="nav-cta" data-open-inquiry="General Inquiry">Talk to us</button>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+      >
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+      </button>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="#extreme-temp">Products</a>
+      <a href="#glass">Glass</a>
+      <a href="#food-grade">Food Grade</a>
+      <a href="#chains">Chains</a>
+      <a href="#industries">Industries</a>
+      <a href="#partners">Partners</a>
+      <button type="button" class="btn btn-primary" data-open-inquiry="General Inquiry">Talk to us</button>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. HERO — BLACK -->
+    <section class="section section-black hero" id="hero" aria-labelledby="hero-heading">
+      <div class="hero-media" data-zoom-layer>
+        <img
+          src="assets/hero-oil-drop.jpg"
+          alt="Macro close-up of a golden amber industrial oil drop above a precision dark steel bearing"
+          class="hero-img"
+          fetchpriority="high"
+          decoding="async"
+        >
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <h1 class="display-title reveal" id="hero-heading">Built for the heat.</h1>
+          <p class="lead reveal reveal-delay-1">Specialty lubricants that keep Indian industry moving.</p>
+          <div class="action-row reveal reveal-delay-2">
+            <a href="#industries" class="btn btn-primary">Find your product</a>
+            <button type="button" class="btn btn-outline-light" data-open-inquiry="General Inquiry">Talk to us</button>
+          </div>
+        </div>
+      </div>
+
+      <a href="#extreme-temp" class="scroll-cue" aria-label="Scroll to Extreme temperature section">
+        <span class="scroll-cue-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- 2. EXTREME TEMPERATURE — WHITE (PINNED SECTION) -->
+    <section class="pin-wrapper section-white" id="extreme-temp" aria-labelledby="temp-heading">
+      <div class="pin-stage">
+        <div class="container temp-layout">
+          <div class="temp-copy">
+            <h2 class="display-title temp-headline" id="temp-heading">
+              Up to <span class="amber-text-light">1500°C.</span>
+            </h2>
+            <p class="lead temp-line">Molyslip Ceramslip anti-seize, for when ordinary compounds give up.</p>
+            <div class="temp-action">
+              <button
+                type="button"
+                class="inline-link inline-link-dark"
+                data-open-inquiry="Molyslip Ceramslip (Up to 1500°C)"
+              >
+                Ask about Ceramslip
+                <span class="link-arrow" aria-hidden="true">→</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="temp-visual-wrap">
+            <div class="thermal-rail" aria-hidden="true">
+              <div class="thermal-rail-fill" data-thermal-fill></div>
+            </div>
+            <figure class="media-frame media-frame-light temp-figure">
+              <img
+                src="assets/extreme-temp-bearing.jpg"
+                alt="Precision steel bearing ring coated with silver ceramic anti-seize compound and warm amber inner glow"
+                loading="lazy"
+                decoding="async"
+                class="pin-zoom-img"
+                data-pin-img
+              >
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. GLASS — DEEP NAVY -->
+    <section class="section section-navy feature-split" id="glass" aria-labelledby="glass-heading">
+      <div class="container split-stack">
+        <div class="split-copy reveal">
+          <h2 class="display-title" id="glass-heading">From gob to bottle.</h2>
+          <p class="lead">Lubricants, coatings, moulds and spares for the glass line.</p>
+          <button
+            type="button"
+            class="inline-link inline-link-light"
+            data-open-inquiry="Glass Line Lubricants, Coatings, Moulds & Spares"
+          >
+            Explore glass line
+            <span class="link-arrow" aria-hidden="true">→</span>
+          </button>
+        </div>
+
+        <figure class="media-frame media-frame-navy full-visual" data-zoom-layer>
+          <img
+            src="assets/glass-bottles.jpg"
+            alt="Glowing molten amber glass bottles moving along a dark steel glass-plant conveyor line"
+            loading="lazy"
+            decoding="async"
+          >
+        </figure>
+      </div>
+    </section>
+
+    <!-- 4. FOOD GRADE — WHITE -->
+    <section class="section section-white feature-split" id="food-grade" aria-labelledby="food-heading">
+      <div class="container split-side">
+        <div class="split-copy reveal">
+          <h2 class="display-title" id="food-heading">Safe where food is.</h2>
+          <p class="lead">NSF-registered lubricants, supplied in original sealed packs.</p>
+          <button
+            type="button"
+            class="inline-link inline-link-dark"
+            data-open-inquiry="NSF-Registered Food-Grade Lubricants"
+          >
+            Request NSF pack details
+            <span class="link-arrow" aria-hidden="true">→</span>
+          </button>
+        </div>
+
+        <figure class="media-frame media-frame-light side-visual" data-zoom-layer>
+          <img
+            src="assets/food-grade-pack.jpg"
+            alt="Sealed brushed stainless-steel industrial canister beside a mirror-polished steel bearing and a single amber oil drop"
+            loading="lazy"
+            decoding="async"
+          >
+        </figure>
+      </div>
+    </section>
+
+    <!-- 5. CHAINS — BLACK -->
+    <section class="section section-black feature-split" id="chains" aria-labelledby="chains-heading">
+      <div class="container split-stack">
+        <div class="split-copy split-copy-center reveal">
+          <h2 class="display-title" id="chains-heading">Every link. Covered.</h2>
+          <p class="lead">Chain oils for ovens, stenters, film lines and presses.</p>
+          <button
+            type="button"
+            class="inline-link inline-link-light"
+            data-open-inquiry="Industrial Chain Oils"
+          >
+            Ask about chain oils
+            <span class="link-arrow" aria-hidden="true">→</span>
+          </button>
+        </div>
+
+        <figure class="media-frame media-frame-black wide-visual" data-zoom-layer>
+          <img
+            src="assets/chain-oil.jpg"
+            alt="Heavy steel industrial roller chain glistened with golden amber high-temperature chain oil against black"
+            loading="lazy"
+            decoding="async"
+          >
+        </figure>
+      </div>
+    </section>
+
+    <!-- 6. INDUSTRIES — DEEP NAVY -->
+    <section class="section section-navy industries-section" id="industries" aria-labelledby="industries-heading">
+      <div class="container">
+        <div class="industries-header reveal">
+          <h2 class="display-title" id="industries-heading">Your industry. Your oil.</h2>
+        </div>
+
+        <div class="selector-scroll" role="region" aria-label="Industry selector">
+          <div class="industry-tabs" role="tablist" aria-label="Industries served by JDK Engineering Solutions">
+            <button type="button" role="tab" id="tab-glass" aria-selected="true" aria-controls="industry-panel" data-industry="glass" tabindex="0">Glass</button>
+            <button type="button" role="tab" id="tab-food" aria-selected="false" aria-controls="industry-panel" data-industry="food" tabindex="-1">Food &amp; Pharma</button>
+            <button type="button" role="tab" id="tab-automotive" aria-selected="false" aria-controls="industry-panel" data-industry="automotive" tabindex="-1">Automotive</button>
+            <button type="button" role="tab" id="tab-textile" aria-selected="false" aria-controls="industry-panel" data-industry="textile" tabindex="-1">Textile</button>
+            <button type="button" role="tab" id="tab-steel" aria-selected="false" aria-controls="industry-panel" data-industry="steel" tabindex="-1">Steel</button>
+            <button type="button" role="tab" id="tab-film" aria-selected="false" aria-controls="industry-panel" data-industry="film" tabindex="-1">Plastic Film</button>
+            <button type="button" role="tab" id="tab-ports" aria-selected="false" aria-controls="industry-panel" data-industry="ports" tabindex="-1">Ports &amp; Offshore</button>
+          </div>
+        </div>
+
+        <div
+          class="industry-panel"
+          id="industry-panel"
+          role="tabpanel"
+          aria-labelledby="tab-glass"
+          tabindex="0"
+        >
+          <div class="industry-panel-copy">
+            <h3 class="industry-panel-title" id="industry-title">Glass</h3>
+            <p class="lead" id="industry-line">Lubricants, coatings, moulds and spares for the glass line.</p>
+            <button
+              type="button"
+              class="inline-link inline-link-light"
+              id="industry-cta"
+              data-open-inquiry="Industry Recommendation: Glass"
+            >
+              Get a Glass recommendation
+              <span class="link-arrow" aria-hidden="true">→</span>
+            </button>
+          </div>
+
+          <figure class="media-frame media-frame-navy industry-media">
+            <img
+              id="industry-img"
+              src="assets/glass-bottles.jpg"
+              alt="Glowing molten amber glass bottles moving along a dark steel glass-plant conveyor line"
+              loading="lazy"
+              decoding="async"
+            >
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. PARTNERS — WHITE -->
+    <section class="section section-white partners-section" id="partners" aria-labelledby="partners-heading">
+      <div class="container">
+        <div class="partners-header reveal">
+          <h2 class="display-title" id="partners-heading">World-class names. Local support.</h2>
+        </div>
+
+        <div class="partners-row reveal reveal-delay-1" aria-label="Principal brands">
+          <div class="partner-item partner-verified">
+            <span class="partner-wordmark">MOLYSLIP</span>
+          </div>
+          <div class="partner-item partner-slot" aria-label="Additional principal logo slot">
+            <span class="partner-slot-label">Principal logo</span>
+          </div>
+          <div class="partner-item partner-slot" aria-label="Additional principal logo slot">
+            <span class="partner-slot-label">Principal logo</span>
+          </div>
+          <div class="partner-item partner-slot" aria-label="Additional principal logo slot">
+            <span class="partner-slot-label">Principal logo</span>
+          </div>
+        </div>
+        <p class="partners-note">Additional principal logos will be placed directly from your product catalog PDFs.</p>
+      </div>
+    </section>
+
+    <!-- 8. CLOSING — BLACK -->
+    <section class="section section-black closing-section" id="closing" aria-labelledby="closing-heading">
+      <div class="container closing-content">
+        <h2 class="display-title closing-title reveal" id="closing-heading">Stop downtime before it starts.</h2>
+        <div class="reveal reveal-delay-1">
+          <button
+            type="button"
+            class="btn btn-primary btn-lg"
+            data-open-inquiry="Product Recommendation"
+          >
+            Get a recommendation
+          </button>
+        </div>
+      </div>
+
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <p class="footer-signoff">JDK Engineering Solutions. Passion For Excellence.</p>
+          <p class="footer-legal">JDK Engineering Solutions Pvt. Ltd. · India</p>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <!-- Accessible Native Inquiry Dialog -->
+  <dialog class="inquiry-dialog" id="inquiry-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-shell">
+      <div class="dialog-top">
+        <div>
+          <p class="dialog-kicker">JDK Engineering Solutions</p>
+          <h2 class="dialog-title" id="dialog-title">Get a recommendation</h2>
+        </div>
+        <button type="button" class="dialog-close" id="dialog-close" aria-label="Close dialog">×</button>
+      </div>
+
+      <form class="inquiry-form" id="inquiry-form" novalidate>
+        <div class="field">
+          <label for="inq-topic">Focus area</label>
+          <input type="text" id="inq-topic" name="topic" value="General Inquiry" readonly>
+        </div>
+
+        <div class="field">
+          <label for="inq-name">Full name</label>
+          <input type="text" id="inq-name" name="name" autocomplete="name" required placeholder="Your name">
+        </div>
+
+        <div class="field">
+          <label for="inq-company">Company</label>
+          <input type="text" id="inq-company" name="company" autocomplete="organization" required placeholder="Plant or company name">
+        </div>
+
+        <div class="field">
+          <label for="inq-email">Work email</label>
+          <input type="email" id="inq-email" name="email" autocomplete="email" required placeholder="name@company.com">
+        </div>
+
+        <div class="field">
+          <label for="inq-notes">Application or equipment</label>
+          <textarea id="inq-notes" name="notes" rows="3" placeholder="Tell us about your line, temperature, or lubrication requirement."></textarea>
+        </div>
+
+        <p class="form-error" id="form-error" role="alert" hidden></p>
+
+        <div class="dialog-actions">
+          <button type="submit" class="btn btn-primary">Prepare inquiry</button>
+          <button type="button" class="btn btn-outline-light" id="dialog-cancel">Cancel</button>
+        </div>
+      </form>
+
+      <div class="inquiry-success" id="inquiry-success" hidden>
+        <h3 class="success-title">Inquiry ready.</h3>
+        <p class="success-body" id="success-summary"></p>
+        <p class="success-note">Connect your official JDK sales endpoint or email before launch to send submissions live.</p>
+        <button type="button" class="btn btn-primary" id="success-close">Done</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
