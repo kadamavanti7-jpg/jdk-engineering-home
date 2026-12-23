@@ -1,30 +1,34 @@
 /* ==========================================================================
    JDK Engineering Solutions Pvt. Ltd. — Home Page
-   Strict surface alternation: Black (#050506) / White (#FFFFFF) / Deep Navy (#071326)
-   Single accent: Amber (#F59E0B on dark, #B45309 on white for WCAG AA contrast)
+   Refined industrial engineering palette:
+   Primary dark: #14181C | Secondary dark: #20262C | Navigation: #191E23
+   Light section: #F1F0EB | Light product cards: #E5E4DF
+   Amber accent: #D99A32 | Hover: #F2C66D | Light-surface AA amber: #8A5D12
    ========================================================================== */
 
 :root {
-  --bg-black: #050506;
-  --bg-white: #FFFFFF;
-  --bg-navy: #071326;
+  --bg-black: #14181C;
+  --bg-white: #F1F0EB;
+  --bg-navy: #20262C;
+  --bg-nav: #191E23;
+  --bg-card-light: #E5E4DF;
 
-  --ink-on-dark: #F5F5F7;
-  --muted-on-dark: #A9ABB4;
+  --ink-on-dark: #FFFFFF;
+  --muted-on-dark: #B0B7BF;
   --line-on-dark: rgba(255, 255, 255, 0.14);
 
-  --ink-on-navy: #F4F6FA;
-  --muted-on-navy: #AAB9D0;
-  --line-on-navy: rgba(244, 246, 250, 0.16);
+  --ink-on-navy: #FFFFFF;
+  --muted-on-navy: #B0B7BF;
+  --line-on-navy: rgba(255, 255, 255, 0.14);
 
-  --ink-on-light: #0A0A0B;
-  --muted-on-light: #4E4E56;
-  --line-on-light: rgba(10, 10, 11, 0.14);
+  --ink-on-light: #20262C;
+  --muted-on-light: #485058;
+  --line-on-light: rgba(32, 38, 44, 0.16);
 
-  --amber-dark: #F59E0B;
-  --amber-dark-hover: #FBBF24;
-  --amber-light: #B45309;
-  --amber-light-hover: #92400E;
+  --amber-dark: #D99A32;
+  --amber-dark-hover: #F2C66D;
+  --amber-light: #8A5D12;
+  --amber-light-hover: #6F4A0E;
 
   --font-display: 'Inter Tight', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
   --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
@@ -216,13 +220,13 @@ button {
 
 .btn-outline-light {
   background-color: transparent;
-  border-color: rgba(245, 245, 247, 0.34);
+  border-color: rgba(255, 255, 255, 0.34);
   color: var(--ink-on-dark);
 }
 
 .btn-outline-light:hover {
   border-color: var(--amber-dark);
-  color: var(--amber-dark);
+  color: var(--amber-dark-hover);
 }
 
 .inline-link {
@@ -274,13 +278,13 @@ button {
   right: 0;
   z-index: 100;
   height: var(--header-height);
-  background-color: rgba(5, 5, 6, 0.88);
+  background-color: rgba(25, 30, 35, 0.9);
   border-bottom: 1px solid transparent;
   transition: background-color 0.3s ease, border-color 0.3s ease;
 }
 
 .site-header.is-scrolled {
-  background-color: rgba(5, 5, 6, 0.96);
+  background-color: var(--bg-nav);
   border-bottom-color: var(--line-on-dark);
 }
 
@@ -333,16 +337,17 @@ button {
 .nav-cta {
   padding: 0.5rem 1.125rem;
   border-radius: 999px;
-  border: 1px solid rgba(245, 158, 11, 0.55);
+  border: 1px solid rgba(217, 154, 50, 0.65);
   background: transparent;
   color: var(--amber-dark);
   font-size: 0.875rem;
   font-weight: 600;
-  transition: background-color 0.2s ease, color 0.2s ease;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
 }
 
 .nav-cta:hover {
   background-color: var(--amber-dark);
+  border-color: var(--amber-dark);
   color: var(--bg-black);
 }
 
@@ -380,7 +385,7 @@ button {
   left: 0;
   right: 0;
   bottom: 0;
-  background-color: var(--bg-black);
+  background-color: var(--bg-nav);
   padding: 2rem var(--gutter) 3rem;
   display: flex;
   flex-direction: column;
@@ -447,8 +452,8 @@ button {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(5, 5, 6, 0.88) 0%, rgba(5, 5, 6, 0.45) 42%, rgba(5, 5, 6, 0.0) 72%),
-    linear-gradient(180deg, rgba(5, 5, 6, 0.42) 0%, rgba(5, 5, 6, 0.0) 40%, rgba(5, 5, 6, 0.72) 100%);
+    linear-gradient(90deg, rgba(20, 24, 28, 0.9) 0%, rgba(20, 24, 28, 0.48) 42%, rgba(20, 24, 28, 0.0) 72%),
+    linear-gradient(180deg, rgba(20, 24, 28, 0.45) 0%, rgba(20, 24, 28, 0.0) 40%, rgba(20, 24, 28, 0.78) 100%);
 }
 
 .hero-content {
@@ -477,7 +482,7 @@ button {
   display: block;
   width: 1px;
   height: 36px;
-  background-color: rgba(245, 158, 11, 0.75);
+  background-color: rgba(217, 154, 50, 0.78);
   animation: cuePulse 2.2s ease-in-out infinite;
 }
 
@@ -561,7 +566,7 @@ button {
 
 .thermal-rail {
   width: 4px;
-  background-color: rgba(10, 10, 11, 0.1);
+  background-color: rgba(32, 38, 44, 0.14);
   overflow: hidden;
 }
 
@@ -702,7 +707,7 @@ button {
 .solution-card {
   width: 100%;
   border: 1px solid var(--line-on-light);
-  background-color: var(--bg-white);
+  background-color: var(--bg-card-light);
   transition: border-color 0.25s var(--ease-out);
 }
 
@@ -719,7 +724,7 @@ button {
 }
 
 .solution-card:hover {
-  border-color: rgba(10, 10, 11, 0.34);
+  border-color: rgba(32, 38, 44, 0.36);
 }
 
 .solution-card[open] {
@@ -748,7 +753,7 @@ button {
 .solution-media {
   aspect-ratio: 16 / 10;
   overflow: hidden;
-  background-color: #F4F4F5;
+  background-color: var(--bg-card-light);
 }
 
 .solution-media img {
@@ -1076,12 +1081,12 @@ button {
   width: min(92vw, 540px);
   padding: 0;
   border: 1px solid var(--line-on-dark);
-  background-color: #0D0D10;
+  background-color: var(--bg-navy);
   color: var(--ink-on-dark);
 }
 
 .inquiry-dialog::backdrop {
-  background-color: rgba(5, 5, 6, 0.82);
+  background-color: rgba(20, 24, 28, 0.84);
 }
 
 .dialog-shell {
@@ -1134,7 +1139,7 @@ button {
   margin: 0 0 1.5rem;
   padding: 0.625rem 0.875rem;
   border-left: 3px solid var(--amber-dark);
-  background-color: #050506;
+  background-color: var(--bg-black);
   font-size: 0.9375rem;
   font-weight: 600;
   color: var(--amber-dark);
