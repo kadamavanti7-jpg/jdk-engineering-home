@@ -300,9 +300,10 @@ button {
   align-items: center;
   gap: 0.625rem;
   font-family: var(--font-display);
-  font-size: 1.125rem;
+  font-size: clamp(0.95rem, 1.4vw, 1.125rem);
   font-weight: 800;
-  letter-spacing: 0.04em;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
   color: var(--ink-on-dark);
 }
 
@@ -1129,81 +1130,48 @@ button {
   color: var(--amber-dark);
 }
 
-.inquiry-form {
-  display: flex;
-  flex-direction: column;
-  gap: 1.125rem;
-}
-
-.field {
-  display: flex;
-  flex-direction: column;
-  gap: 0.375rem;
-}
-
-.field label {
-  font-size: 0.8125rem;
+.dialog-topic {
+  margin: 0 0 1.5rem;
+  padding: 0.625rem 0.875rem;
+  border-left: 3px solid var(--amber-dark);
+  background-color: #050506;
+  font-size: 0.9375rem;
   font-weight: 600;
+  color: var(--amber-dark);
+}
+
+.contact-list {
+  margin: 0 0 1.75rem;
+  border-top: 1px solid var(--line-on-dark);
+}
+
+.contact-row {
+  padding-block: 0.875rem;
+  border-bottom: 1px solid var(--line-on-dark);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.contact-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
   color: var(--muted-on-dark);
 }
 
-.field input,
-.field textarea {
-  width: 100%;
-  padding: 0.75rem 0.875rem;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  background-color: #050506;
-  color: var(--ink-on-dark);
-  font-family: var(--font-body);
-  font-size: 0.9375rem;
-  transition: border-color 0.2s ease;
-}
-
-.field input:focus,
-.field textarea:focus {
-  outline: none;
-  border-color: var(--amber-dark);
-}
-
-.field input[readonly] {
-  color: var(--amber-dark);
-  border-color: rgba(245, 158, 11, 0.35);
-}
-
-.form-error {
+.contact-value {
   margin: 0;
-  font-size: 0.875rem;
-  color: var(--amber-dark);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--ink-on-dark);
 }
 
 .dialog-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
-  margin-top: 0.5rem;
-}
-
-.inquiry-success[hidden] {
-  display: none;
-}
-
-.success-title {
-  margin: 0 0 0.75rem;
-  font-family: var(--font-display);
-  font-size: 1.75rem;
-  font-weight: 800;
-  color: var(--amber-dark);
-}
-
-.success-body {
-  margin: 0 0 1rem;
-  color: var(--ink-on-dark);
-}
-
-.success-note {
-  margin: 0 0 1.75rem;
-  font-size: 0.875rem;
-  color: var(--muted-on-dark);
 }
 
 /* ==========================================================================

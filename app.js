@@ -256,24 +256,22 @@
   });
 
   // ---------------------------------------------------------------------------
-  // 5. Accessible native <dialog> for inquiry CTA
+  // 5. Accessible native <dialog> for direct contact info (no user data input)
   // ---------------------------------------------------------------------------
   const dialog = document.getElementById('inquiry-dialog');
   const dialogClose = document.getElementById('dialog-close');
   const dialogCancel = document.getElementById('dialog-cancel');
-  const successClose = document.getElementById('success-close');
-  const form = document.getElementById('inquiry-form');
-  const successView = document.getElementById('inquiry-success');
-  const successSummary = document.getElementById('success-summary');
-  const topicInput = document.getElementById('inq-topic');
-  const formError = document.getElementById('form-error');
+  const dialogTopic = document.getElementById('dialog-topic');
+  const dialogMailto = document.getElementById('dialog-mailto');
+  const dialogEmailBtn = document.getElementById('dialog-email-btn');
 
-  const openInquiry = (topic) => {
-    if (!dialog || !form || !successView) return;
-    form.hidden = false;
-    successView.hidden = true;
-    if (formError) formError.hidden = true;
-    if (topicInput) topicInput.value = topic || 'General Inquiry';
+  const openContact = (topic) => {
+    if (!dialog) return;
+    const label = topic || 'General Inquiry';
+    const mailHref = `mailto:sales@jdkenggsolutions.com?subject=${encodeURIComponent(`JDK Inquiry: ${label}`)}`;
+    if (dialogTopic) dialogTopic.textContent = label;
+    if (dialogMailto) dialogMailto.setAttribute('href', mailHref);
+    if (dialogEmailBtn) dialogEmailBtn.setAttribute('href', mailHref);
 
     if (typeof dialog.showModal === 'function') {
       dialog.showModal();
@@ -294,51 +292,15 @@
   document.addEventListener('click', (event) => {
     const trigger = event.target.closest('[data-open-inquiry]');
     if (!trigger) return;
-    openInquiry(trigger.getAttribute('data-open-inquiry'));
+    openContact(trigger.getAttribute('data-open-inquiry'));
   });
 
   if (dialogClose) dialogClose.addEventListener('click', closeDialog);
   if (dialogCancel) dialogCancel.addEventListener('click', closeDialog);
-  if (successClose) successClose.addEventListener('click', closeDialog);
 
   if (dialog) {
     dialog.addEventListener('click', (event) => {
       if (event.target === dialog) closeDialog();
-    });
-  }
-
-  if (form) {
-    form.addEventListener('submit', (event) => {
-      event.preventDefault();
-      const name = form.elements.name.value.trim();
-      const company = form.elements.company.value.trim();
-      const email = form.elements.email.value.trim();
-      const topic = form.elements.topic.value.trim();
-
-      const notes = form.elements.notes.value.trim();
-
-      if (!name || !company || !email || !email.includes('@')) {
-        if (formError) {
-          formError.textContent = 'Please enter your name, company, and a valid work email.';
-          formError.hidden = false;
-        }
-        return;
-      }
-
-      if (formError) formError.hidden = true;
-      form.hidden = true;
-      if (successSummary) {
-        successSummary.textContent = `${name} (${company}) — ${topic}.`;
-      }
-      const mailtoLink = document.getElementById('mailto-link');
-      if (mailtoLink) {
-        const subject = encodeURIComponent(`JDK Inquiry: ${topic}`);
-        const body = encodeURIComponent(
-          `Name: ${name}\nCompany: ${company}\nEmail: ${email}\nFocus: ${topic}\n\n${notes}`
-        );
-        mailtoLink.href = `mailto:sales@jdkenggsolutions.com?subject=${subject}&body=${body}`;
-      }
-      if (successView) successView.hidden = false;
     });
   }
 })();
