@@ -315,6 +315,8 @@
       const email = form.elements.email.value.trim();
       const topic = form.elements.topic.value.trim();
 
+      const notes = form.elements.notes.value.trim();
+
       if (!name || !company || !email || !email.includes('@')) {
         if (formError) {
           formError.textContent = 'Please enter your name, company, and a valid work email.';
@@ -327,6 +329,14 @@
       form.hidden = true;
       if (successSummary) {
         successSummary.textContent = `${name} (${company}) — ${topic}.`;
+      }
+      const mailtoLink = document.getElementById('mailto-link');
+      if (mailtoLink) {
+        const subject = encodeURIComponent(`JDK Inquiry: ${topic}`);
+        const body = encodeURIComponent(
+          `Name: ${name}\nCompany: ${company}\nEmail: ${email}\nFocus: ${topic}\n\n${notes}`
+        );
+        mailtoLink.href = `mailto:sales@jdkenggsolutions.com?subject=${subject}&body=${body}`;
       }
       if (successView) successView.hidden = false;
     });
