@@ -1,34 +1,34 @@
 /* ==========================================================================
    JDK Engineering Solutions Pvt. Ltd. — Home Page
-   Refined industrial engineering palette:
-   Primary dark: #14181C | Secondary dark: #20262C | Navigation: #191E23
-   Light section: #F1F0EB | Light product cards: #E5E4DF
-   Amber accent: #D99A32 | Hover: #F2C66D | Light-surface AA amber: #8A5D12
+   Soft graphite & warm neutral colour system:
+   Main background: #242628 | Alternate section: #303336 | Cards/media: #3C4043
+   Accent/CTAs: #C99A50 (hover: #D9B06B)
+   Primary text: #E3DFD7 | Secondary text: #B1B2B0 | Borders: #484B4D
    ========================================================================== */
 
 :root {
-  --bg-black: #14181C;
-  --bg-white: #F1F0EB;
-  --bg-navy: #20262C;
-  --bg-nav: #191E23;
-  --bg-card-light: #E5E4DF;
+  --bg-black: #242628;
+  --bg-white: #303336;
+  --bg-navy: #242628;
+  --bg-nav: #242628;
+  --bg-card-light: #3C4043;
 
-  --ink-on-dark: #FFFFFF;
-  --muted-on-dark: #B0B7BF;
-  --line-on-dark: rgba(255, 255, 255, 0.14);
+  --ink-on-dark: #E3DFD7;
+  --muted-on-dark: #B1B2B0;
+  --line-on-dark: #484B4D;
 
-  --ink-on-navy: #FFFFFF;
-  --muted-on-navy: #B0B7BF;
-  --line-on-navy: rgba(255, 255, 255, 0.14);
+  --ink-on-navy: #E3DFD7;
+  --muted-on-navy: #B1B2B0;
+  --line-on-navy: #484B4D;
 
-  --ink-on-light: #20262C;
-  --muted-on-light: #485058;
-  --line-on-light: rgba(32, 38, 44, 0.16);
+  --ink-on-light: #E3DFD7;
+  --muted-on-light: #B1B2B0;
+  --line-on-light: #484B4D;
 
-  --amber-dark: #D99A32;
-  --amber-dark-hover: #F2C66D;
-  --amber-light: #8A5D12;
-  --amber-light-hover: #6F4A0E;
+  --amber-dark: #C99A50;
+  --amber-dark-hover: #D9B06B;
+  --amber-light: #C99A50;
+  --amber-light-hover: #D9B06B;
 
   --font-display: 'Inter Tight', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
   --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
@@ -220,7 +220,7 @@ button {
 
 .btn-outline-light {
   background-color: transparent;
-  border-color: rgba(255, 255, 255, 0.34);
+  border-color: var(--line-on-dark);
   color: var(--ink-on-dark);
 }
 
@@ -278,7 +278,7 @@ button {
   right: 0;
   z-index: 100;
   height: var(--header-height);
-  background-color: rgba(25, 30, 35, 0.9);
+  background-color: rgba(36, 38, 40, 0.92);
   border-bottom: 1px solid transparent;
   transition: background-color 0.3s ease, border-color 0.3s ease;
 }
@@ -337,7 +337,7 @@ button {
 .nav-cta {
   padding: 0.5rem 1.125rem;
   border-radius: 999px;
-  border: 1px solid rgba(217, 154, 50, 0.65);
+  border: 1px solid rgba(201, 154, 80, 0.65);
   background: transparent;
   color: var(--amber-dark);
   font-size: 0.875rem;
@@ -452,8 +452,8 @@ button {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(20, 24, 28, 0.9) 0%, rgba(20, 24, 28, 0.48) 42%, rgba(20, 24, 28, 0.0) 72%),
-    linear-gradient(180deg, rgba(20, 24, 28, 0.45) 0%, rgba(20, 24, 28, 0.0) 40%, rgba(20, 24, 28, 0.78) 100%);
+    linear-gradient(90deg, rgba(36, 38, 40, 0.88) 0%, rgba(36, 38, 40, 0.48) 42%, rgba(36, 38, 40, 0.0) 72%),
+    linear-gradient(180deg, rgba(36, 38, 40, 0.45) 0%, rgba(36, 38, 40, 0.0) 40%, rgba(36, 38, 40, 0.78) 100%);
 }
 
 .hero-content {
@@ -482,7 +482,7 @@ button {
   display: block;
   width: 1px;
   height: 36px;
-  background-color: rgba(217, 154, 50, 0.78);
+  background-color: rgba(201, 154, 80, 0.78);
   animation: cuePulse 2.2s ease-in-out infinite;
 }
 
@@ -519,15 +519,15 @@ button {
 }
 
 .media-frame-black {
-  background-color: var(--bg-black);
+  background-color: var(--bg-card-light);
 }
 
 .media-frame-navy {
-  background-color: var(--bg-navy);
+  background-color: var(--bg-card-light);
 }
 
 .media-frame-light {
-  background-color: var(--bg-white);
+  background-color: var(--bg-card-light);
 }
 
 /* ==========================================================================
@@ -566,7 +566,7 @@ button {
 
 .thermal-rail {
   width: 4px;
-  background-color: rgba(32, 38, 44, 0.14);
+  background-color: var(--line-on-light);
   overflow: hidden;
 }
 
@@ -724,7 +724,7 @@ button {
 }
 
 .solution-card:hover {
-  border-color: rgba(32, 38, 44, 0.36);
+  border-color: var(--muted-on-light);
 }
 
 .solution-card[open] {
@@ -1081,12 +1081,12 @@ button {
   width: min(92vw, 540px);
   padding: 0;
   border: 1px solid var(--line-on-dark);
-  background-color: var(--bg-navy);
+  background-color: var(--bg-white);
   color: var(--ink-on-dark);
 }
 
 .inquiry-dialog::backdrop {
-  background-color: rgba(20, 24, 28, 0.84);
+  background-color: rgba(36, 38, 40, 0.84);
 }
 
 .dialog-shell {
