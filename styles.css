@@ -30,8 +30,8 @@
   --amber-light: #C99A50;
   --amber-light-hover: #D9B06B;
 
-  --font-display: 'Inter Tight', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-display: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-body: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
 
   --container-max: 1280px;
   --gutter: clamp(1.25rem, 4vw, 3.5rem);
@@ -57,6 +57,7 @@ body {
   margin: 0;
   font-family: var(--font-body);
   font-size: 16px;
+  font-weight: 400;
   line-height: 1.5;
   color: var(--ink-on-dark);
   background-color: var(--bg-black);
@@ -99,7 +100,7 @@ button {
   z-index: 200;
   background: var(--amber-dark);
   color: var(--bg-black);
-  font-weight: 600;
+  font-weight: 500;
   padding: 0.75rem 1.25rem;
   transition: top 0.2s ease;
 }
@@ -145,19 +146,25 @@ button {
 .display-title {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(2.75rem, 6.7vw, 6rem); /* 44px mobile -> 96px desktop */
-  font-weight: 800;
-  line-height: 0.96;
-  letter-spacing: -0.04em;
+  font-size: clamp(2.75rem, 6.4vw, 5.75rem);
+  font-weight: 600;
+  line-height: 1.06;
+  letter-spacing: -0.022em;
   text-wrap: balance;
+}
+
+h1.display-title {
+  letter-spacing: -0.025em;
+  line-height: 1.04;
 }
 
 .lead {
   margin: 1.5rem 0 0;
-  font-size: clamp(1.0625rem, 1.55vw, 1.375rem);
-  line-height: 1.45;
-  letter-spacing: -0.01em;
-  max-width: 38ch;
+  font-size: clamp(1.0625rem, 1.4vw, 1.25rem);
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+  max-width: 42ch;
 }
 
 .section-black .lead {
@@ -193,8 +200,8 @@ button {
   padding: 0 1.625rem;
   border-radius: 999px;
   font-size: 0.9375rem;
-  font-weight: 600;
-  letter-spacing: -0.01em;
+  font-weight: 500;
+  letter-spacing: 0;
   border: 1px solid transparent;
   transition: background-color 0.25s var(--ease-out), border-color 0.25s var(--ease-out), color 0.25s var(--ease-out), transform 0.25s var(--ease-out);
 }
@@ -237,9 +244,9 @@ button {
   padding: 0.25rem 0;
   border: 0;
   background: transparent;
-  font-size: 1.0625rem;
-  font-weight: 600;
-  letter-spacing: -0.01em;
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0;
   transition: color 0.25s var(--ease-out);
 }
 
@@ -304,9 +311,9 @@ button {
   align-items: center;
   gap: 0.625rem;
   font-family: var(--font-display);
-  font-size: clamp(0.95rem, 1.4vw, 1.125rem);
-  font-weight: 800;
-  letter-spacing: -0.01em;
+  font-size: clamp(0.95rem, 1.25vw, 1.0625rem);
+  font-weight: 600;
+  letter-spacing: -0.005em;
   white-space: nowrap;
   color: var(--ink-on-dark);
 }
@@ -341,7 +348,8 @@ button {
   background: transparent;
   color: var(--amber-dark);
   font-size: 0.875rem;
-  font-weight: 600;
+  font-weight: 500;
+  letter-spacing: 0;
   transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
 }
 
@@ -399,9 +407,10 @@ button {
 
 .mobile-nav a {
   font-family: var(--font-display);
-  font-size: 1.75rem;
-  font-weight: 700;
-  letter-spacing: -0.02em;
+  font-size: 1.5rem;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
   color: var(--ink-on-dark);
   border-bottom: 1px solid var(--line-on-dark);
   padding-bottom: 0.75rem;
@@ -688,12 +697,16 @@ button {
 }
 
 .solutions-title {
-  font-size: clamp(2.25rem, 4.8vw, 4.25rem);
+  font-size: clamp(2.125rem, 4.4vw, 3.75rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.08;
 }
 
 .solutions-header .lead {
   margin-top: 1rem;
-  font-size: clamp(1rem, 1.3vw, 1.1875rem);
+  font-size: clamp(1rem, 1.25vw, 1.125rem);
+  line-height: 1.5;
 }
 
 .solutions-grid {
@@ -782,10 +795,10 @@ button {
 .solution-title {
   margin: 0;
   font-family: var(--font-display);
-  font-size: 1.1875rem;
-  font-weight: 700;
-  letter-spacing: -0.02em;
-  line-height: 1.2;
+  font-size: 1.125rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
   color: var(--ink-on-light);
 }
 
@@ -826,7 +839,8 @@ button {
 .solution-brief {
   margin: 0.5rem 0 0;
   font-size: 0.9375rem;
-  line-height: 1.45;
+  font-weight: 400;
+  line-height: 1.5;
   color: var(--muted-on-light);
 }
 
@@ -842,7 +856,8 @@ button {
   flex-direction: column;
   gap: 0.5rem;
   font-size: 0.875rem;
-  line-height: 1.45;
+  font-weight: 400;
+  line-height: 1.5;
   color: var(--ink-on-light);
 }
 
@@ -886,9 +901,9 @@ button {
   border: 0;
   background: transparent;
   font-family: var(--font-display);
-  font-size: clamp(1.125rem, 1.75vw, 1.5rem);
-  font-weight: 700;
-  letter-spacing: -0.02em;
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
+  font-weight: 500;
+  letter-spacing: -0.01em;
   color: var(--muted-on-navy);
   white-space: nowrap;
   transition: color 0.25s var(--ease-out);
@@ -913,6 +928,7 @@ button {
 
 .industry-tabs [role="tab"][aria-selected="true"] {
   color: var(--ink-on-navy);
+  font-weight: 600;
 }
 
 .industry-tabs [role="tab"][aria-selected="true"]::after {
@@ -934,10 +950,10 @@ button {
 .industry-panel-title {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(2rem, 3.6vw, 3.25rem);
-  font-weight: 800;
-  letter-spacing: -0.03em;
-  line-height: 1.05;
+  font-size: clamp(1.875rem, 3.2vw, 2.75rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
   color: var(--ink-on-navy);
 }
 
@@ -993,16 +1009,18 @@ button {
 
 .partner-wordmark {
   font-family: var(--font-display);
-  font-size: clamp(0.875rem, 1.1vw, 1rem);
-  font-weight: 800;
-  letter-spacing: 0.09em;
-  line-height: 1.25;
+  font-size: clamp(0.875rem, 1.05vw, 0.9375rem);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  line-height: 1.35;
   color: var(--ink-on-light);
 }
 
 .partners-note {
   margin: 1.5rem 0 0;
   font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.5;
   color: var(--muted-on-light);
   max-width: 62ch;
 }
@@ -1042,15 +1060,18 @@ button {
 .footer-signoff {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(1rem, 1.4vw, 1.1875rem);
-  font-weight: 700;
-  letter-spacing: -0.01em;
+  font-size: clamp(1rem, 1.25vw, 1.125rem);
+  font-weight: 500;
+  letter-spacing: -0.005em;
+  line-height: 1.4;
   color: var(--ink-on-dark);
 }
 
 .footer-legal {
   margin: 0;
   font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.5;
   color: var(--muted-on-dark);
 }
 
@@ -1103,20 +1124,20 @@ button {
 
 .dialog-kicker {
   margin: 0 0 0.375rem;
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  text-transform: none;
   color: var(--amber-dark);
 }
 
 .dialog-title {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(1.5rem, 3vw, 2rem);
-  font-weight: 800;
-  letter-spacing: -0.03em;
-  line-height: 1.1;
+  font-size: clamp(1.5rem, 2.6vw, 1.875rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
 }
 
 .dialog-close {
@@ -1141,7 +1162,8 @@ button {
   border-left: 3px solid var(--amber-dark);
   background-color: var(--bg-black);
   font-size: 0.9375rem;
-  font-weight: 600;
+  font-weight: 500;
+  line-height: 1.45;
   color: var(--amber-dark);
 }
 
@@ -1159,16 +1181,17 @@ button {
 }
 
 .contact-label {
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  text-transform: none;
   color: var(--muted-on-dark);
 }
 
 .contact-value {
   margin: 0;
   font-size: 0.9375rem;
+  font-weight: 400;
   line-height: 1.5;
   color: var(--ink-on-dark);
 }
